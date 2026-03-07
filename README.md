@@ -1,76 +1,200 @@
-# NeuroEase_trialRun
-A prototype implementation of the NeuroEase platform built to test core features, UI components, and functionality before full-scale development.
+# 🧠 NeuroEase
 
-# React + TypeScript + Vite
+### Making Reading Clearer, Simpler, and More Accessible
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
 
-Currently, two official plugins are available:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=200&section=header&text=NeuroEase&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+</p>
 
-## React Compiler
+<p align="center">
+An accessibility-focused reading assistant that simplifies complex text, improves comprehension, and helps users focus on what matters.
+</p>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+# 🏷 Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+<p align="center">
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+![React](https://img.shields.io/badge/React-18-blue?logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-blue?logo=typescript)
+![Vite](https://img.shields.io/badge/Vite-purple?logo=vite)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-blue?logo=tailwindcss)
+![Accessibility](https://img.shields.io/badge/Accessibility-Focused-green)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+</p>
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
+
+# ✨ Features
+
+📝 **Text Simplification**
+Transform complex passages into clear, readable text.
+
+📄 **Smart Summaries**
+Generate concise summaries of long content.
+
+📊 **Readability Analysis**
+Evaluate text complexity to help users understand difficulty levels.
+
+🎧 **Text-to-Speech**
+Listen to content for improved accessibility and comprehension.
+
+🎯 **Focus Mode**
+Distraction-free reading designed for better concentration.
+
+⚙️ **Accessibility Settings**
+
+* Adjustable font size
+* Line spacing
+* Reading layout
+* Focus customization
+
+🌙 **Dark / Light Mode**
+
+
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+# 📂 Project Structure
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 ```
+src
+│
+├── components
+│   ├── Header.tsx
+│   ├── AccessibilityPanel.tsx
+│   ├── TextInput.tsx
+│   ├── ActionButtons.tsx
+│   ├── ReadabilityScore.tsx
+│   ├── OutputDisplay.tsx
+│   ├── FocusMode.tsx
+│   └── SpeechControls.tsx
+│
+├── hooks
+│   ├── useAccessibility.ts
+│   ├── useSpeech.ts
+│   └── useTheme.ts
+│
+├── App.tsx
+└── main.tsx
+```
+
+---
+
+# ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/oxshee/NeuroEase_trialRun.git
+```
+
+Navigate into the project:
+
+```bash
+cd neuroease
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+App runs at:
+
+```
+http://localhost:5173
+```
+
+---
+
+# 📊 GitHub Stats
+
+
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=oxshee&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oxshee&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 📈 Contribution Activity
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=oxshee&theme=tokyo-night"/>
+
+</p>
+
+---
+
+# 🚧 Current Status
+
+This repository contains the **prototype / trial version** of NeuroEase used to experiment with accessibility features and reading tools.
+
+Future versions may include:
+
+* AI-powered simplification
+* Personalized reading profiles
+* Browser extension
+* Mobile support
+* Advanced accessibility controls
+
+---
+
+# 🎯 Vision
+
+NeuroEase aims to become a **comprehensive accessibility platform for reading and learning**, helping people process information **faster, more clearly, and with less cognitive strain**.
+
+> *Everyone deserves tools that make information easier to understand.*
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome.
+
+1️⃣ Fork the repo
+2️⃣ Create a branch
+3️⃣ Make improvements
+4️⃣ Submit a pull request
+
+Accessibility improvements and UI suggestions are especially appreciated.
+
+---
+
+# 👨‍💻 Author
+
+Developed by **Oishee Chatterjee**
+
+GitHub
+[https://github.com/oxshee](https://github.com/oxshee)
+
+---
+
+# ⭐ Support
+
+If you find NeuroEase useful, please consider giving the repository a **star ⭐**.
+
+It helps the project grow and reach more people.
+
+---
+
+
+r.
