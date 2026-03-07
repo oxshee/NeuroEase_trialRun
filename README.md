@@ -126,9 +126,9 @@ http://localhost:5173
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=oxshee&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=oxshee&show_icons=true&theme=tokyonight"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oxshee&layout=compact&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=oxshee&layout=compact&theme=tokyonight"/>
 
 </p>
 
