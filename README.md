@@ -58,7 +58,7 @@ Distraction-free reading designed for better concentration.
 
 ```
 
----
+
 
 # 📂 Project Structure
 
@@ -84,7 +84,7 @@ src
 └── main.tsx
 ```
 
----
+
 
 # ⚙️ Installation
 
