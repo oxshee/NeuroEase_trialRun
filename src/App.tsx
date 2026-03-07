@@ -224,7 +224,7 @@ export default function Home() {
       )}
 
       <footer className="text-center py-8 text-xs text-muted-foreground">
-        ClearMind • Making reading accessible for everyone
+        NeuroEase • Making reading accessible for everyone
       </footer>
     </div>
   );

@@ -18,7 +18,7 @@ export function Header({ theme, onToggleTheme, onOpenSettings, focusMode }: Head
             <Brain className="w-5 h-5 text-white" />
           </div>
           <div>
-            <h1 className="text-xl font-semibold tracking-tight">ClearMind</h1>
+            <h1 className="text-xl font-semibold tracking-tight">NeuroEase</h1>
             <p className="text-xs text-muted-foreground -mt-0.5">Accessible Reading</p>
           </div>
         </div>

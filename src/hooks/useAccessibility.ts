@@ -16,7 +16,7 @@ const defaultSettings: AccessibilitySettings = {
 export function useAccessibility() {
   const [settings, setSettings] = useState<AccessibilitySettings>(() => {
     if (typeof window !== 'undefined') {
-      const stored = localStorage.getItem('clearmind-accessibility');
+      const stored = localStorage.getItem('NeuroEase-accessibility');
       if (stored) {
         try {
           return { ...defaultSettings, ...JSON.parse(stored) };
@@ -29,7 +29,7 @@ export function useAccessibility() {
   });
 
   useEffect(() => {
-    localStorage.setItem('clearmind-accessibility', JSON.stringify(settings));
+    localStorage.setItem('NeuroEase-accessibility', JSON.stringify(settings));
   }, [settings]);
 
   useEffect(() => {

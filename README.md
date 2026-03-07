@@ -1,3 +1,6 @@
+# NeuroEase_trialRun
+A prototype implementation of the NeuroEase platform built to test core features, UI components, and functionality before full-scale development.
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
